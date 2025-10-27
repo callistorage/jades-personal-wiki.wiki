@@ -975,7 +975,7 @@ if __name__ == "__main__":
 **With ISOLATE**: Organizations can safely deploy AI across teams while meeting regulatory requirements and protecting sensitive information.
 
 ---
--e 
+# 4. Examples 
 ---
 
 ## 4. Your First Enterprise Context-Engineered Application
